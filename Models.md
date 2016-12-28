@@ -3,8 +3,8 @@ This wiki only includes information about the SL series Zaurus.
  Model | Nickname | Type | Processor | NAND | RAM | H/W 
 -------|----------|------|-----------|------|-----|-----
 |SL-A300 |Discovery | Portrait |Intel XScale PXA210 | | | |
-|SL-5000D |Collie | Portrait slider |Intel ~StrongARM SA-1110 | | | |
-|SL-5500 |Collie | Portrait slider |Intel ~StrongARM SA-1110 @ 206 MHz | | | |
+|SL-5000D |Collie | Portrait slider |Intel StrongARM SA-1110 | | | |
+|SL-5500 |Collie | Portrait slider |Intel StrongARM SA-1110 @ 206 MHz | | | |
 |SL-5600, SL-B500 |Poodle | Portrait slider |Intel XScale PXA250 @ 400 MHz | | | Microphone |
 |SL-6000N/L/W |Tosa | Portrait slider |Intel XScale PXA255 @ 400MHz | 64MB/128MB | 64MB | |
 |SL-C700 |Corgi | Clamshell |Intel XScale PXA250 | | | |
