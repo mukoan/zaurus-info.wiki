@@ -1,0 +1,1 @@
+Software supplied with the Zaurus for synchronising the calendar and contact information was mainly developed for Windows although there was a version of Qtopia desktop for Linux. Most users don't sync.
