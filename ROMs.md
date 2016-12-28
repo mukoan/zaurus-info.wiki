@@ -34,7 +34,7 @@ Superceded by Angstrom.
 * [Meanie's pdaXii13](http://www.users.on.net/~hluc/myZaurus/pdaxii13.html) - patched version
 
 # Angstrom
-http://www.angstrom-distribution.org/
+* http://www.angstrom-distribution.org/
 
 # Debian
 * Titchy Linux
