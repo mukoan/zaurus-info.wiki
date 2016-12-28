@@ -1,6 +1,6 @@
 ROMs usually refers to the OS kept in the storage area on a Zaurus which is usually NAND memory. The models with hard disk drives store some system files on there too. Some ROMs require a particular format/partitioning or they won't work.
 
-See also: [kexecboot]
+See also: [[kexecboot|kexecboot]]
 
 # Sharp
 
@@ -39,15 +39,15 @@ http://www.angstrom-distribution.org/
 # Debian
 * Titchy Linux
 * [OmegaMoon Debian](http://www.omegamoon.com/blog/static.php?page=ZaurusDebian)
-* [Poky Linux](https://www.yoctoproject.org/tools-resources/projects/poky) Distribution ''source only'' from Yocto project
+* [Poky Linux](https://www.yoctoproject.org/tools-resources/projects/poky) Distribution **source only** from Yocto project
 * [Andromeda Debian](http://yonggun.tistory.com/77) with Korean language support
 
-! Zubuntu
+# Zubuntu
 * [OmegaMoon Ubuntu 8.04](http://www.omegamoon.com/blog/static.php?page=ZaurusUbuntu)
 
-! ~OpenBSD
+# OpenBSD
 * [OpenBSD](http://www.openbsd.org)
 
-! ~ArchLinux
+# ArchLinux
 * [ZALARM](https://github.com/danboid/ZALARM-install)
 * [greguu](https://github.com/greguu) - kernel and minimal rootfs
