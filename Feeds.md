@@ -1,4 +1,4 @@
-Feeds are organised directories of packages plus a special `Packages` file, stored online. The URL is accessed by HTTP. The Packages file can be built using `ipkg-make-index.sh` script.
+Feeds are organised directories of packages plus a special `Packages` file, stored online. The URL is accessed by HTTP. The Packages file can be built using [ipkg-make-index.sh](http://www.lyndonhill.com/Projects/Zaurus/ipkg-guide.html) script.
 
 ## How to Use a Feed
 
