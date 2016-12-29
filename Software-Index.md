@@ -9,12 +9,14 @@ See also: [Feeds](Feeds)
 |[[Countdown Timer|http://www.lyndonhill.com/Projects/countdowntimer.html]] |Times things | N/A |
 |[[December|http://www.lyndonhill.com/Projects/december.html]] |Image browser | N/A |
 |[[FBReader|https://fbreader.org/content/zaurus]] |ebook reader | N/A |
+|[[Kangoroo|http://www-alg.ist.hokudai.ac.jp/~jan/kangoroo.html]] |Japanese-English dictionary+ | Yes |
 |[[Kismet|https://sourceforge.net/projects/kismet-qte/]] |Wireless network analyser | Yes |
 |[[Keyring 2012|http://www.lyndonhill.com/Projects/keyring.html]] |Password manager | N/A |
 |[[NihongoNirvana|http://nihongonirvana.sourceforge.net/]] |Japanese Kanji look up tool | Yes |
 |[[Prozect|http://www.janerob.com/rob/prozect/]] |Todo list and outliner | Yes |
 |[[Qtopia Alarm Clock|http://qpealarmclock.sourceforge.net/]] |Alarm clock | Yes |
 |[[Quasar Media Player|https://katastrophos.net/andre/blog/software/quasar-media-player/]] |Music player | Yes |
+|[[RPN Calculator|http://www.neilmoomey.com/software/]] |Reverse Polish Notation calculator | Yes |
 |[[toMOTko |http://tomotko.sourceforge.net/]] |Flash card trainer | Yes |
 |[[Tree!Explorer QT|http://www.tree-explorer.com/zausl/teqt.php]] |File manager | Yes |
 |[[Tux Paint|http://www.tuxpaint.org/download/zaurus/]] |Drawing program | Yes |
