@@ -22,5 +22,5 @@ This wiki only includes information about the SL series Zaurus.
 * SL-B500 model name for Japan, named SL-5600 outside Japan
 * SL-C700 and above use CGS display
 * SL-C6000 Models
-** L same as N and has Wi-Fi
-** W same as N and has Wi-Fi and Bluetooth
+  * L same as N and has Wi-Fi
+  * W same as N and has Wi-Fi and Bluetooth
