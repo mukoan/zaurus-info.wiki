@@ -4,8 +4,9 @@ See also: [[kexecboot|kexecboot]]
 
 # Sharp
 
-The Sharp ROM is the default ROM for all Zaurus.
-The SL-5000D and SL-5500 were available with English set to the default locale. Most Zaurus from SL-C700 onwards were Japanese locale by default.
+The Sharp ROM is the default ROM for all Zaurus; it is based on Embedix Linux, Qt/embedded (QTE) and Qtopia Palmtop Environment (QPE). The terms "Qtopia" and QPE are often used interchangeably.
+
+The SL-5000D and SL-5500 were the only Zaurus available outside of Japan and therefore there was a US keyboard version. All other Zaurus were Japanese only but some companies imported them, modified the locale and installed some software to make them usable.
 
 A tweaked kernel was available by a user named Tetsu.
 
@@ -22,10 +23,10 @@ Booted into a command line but would load up Qtopia from SD card.
 A commercially improved version of the Sharp ROM.
 
 # OpenZaurus
-Also known as OZ.
-Based on OpenEmbedded build environment (bitbake).
-Superceded by Angstrom.
+OpenZaurus (OZ) was based on OpenEmbedded build environment (bitbake).
+It has since been superceded by Angstrom.
 
+OpenZaurus was available in two flavours:
 * Opie (based on Qtopia)
 * GPE (Gnu Palmtop Environment)
 
@@ -33,8 +34,8 @@ Superceded by Angstrom.
 * https://sourceforge.net/projects/pdaxrom/  - Project home page is offline but files available
 * [Meanie's pdaXii13](http://www.users.on.net/~hluc/myZaurus/pdaxii13.html) - patched version
 
-# Angstrom
-* http://www.angstrom-distribution.org/
+# Ångström
+* [Angstrom homepage](http://www.angstrom-distribution.org/)
 
 # Debian
 * Titchy Linux
@@ -48,6 +49,7 @@ Superceded by Angstrom.
 # OpenBSD
 * [OpenBSD](http://www.openbsd.org)
 
-# ArchLinux
+# [ArchLinux](https://www.archlinux.org/)
+* [ArchLinux user forums](https://archlinuxarm.org/forum)
 * [ZALARM](https://github.com/danboid/ZALARM-install)
 * [greguu](https://github.com/greguu) - kernel and minimal rootfs
