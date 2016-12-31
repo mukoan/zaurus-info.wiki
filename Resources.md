@@ -4,7 +4,6 @@ This is currently a disorganised list of links.
   * If OESF appears to be not available to your DNS, add the following line to your hosts file: `152.19.134.41 www.oesf.org vhost.ibiblio.org`
 * (Legendary user) [[Meanie's Zaurus pages|http://www.users.on.net/~hluc/myZaurus/]]
 * [[SDJF|http://sdjf.esmartdesign.com/index.html]]
-* [[Sharp Zaurus Portal|http://ezaurus.com/]] (Japanese)
 * [[HELUX|http://helux.tumblr.com]] Handheld Linux blog
 * [[Gnurou|http://www.gnurou.org/code/sharpzaurus]]
 * [[Omegamoon|http://www.omegamoon.com]]
