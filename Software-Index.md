@@ -9,6 +9,7 @@ See also: [Feeds](Feeds)
 |[[Countdown Timer|http://www.lyndonhill.com/Projects/countdowntimer.html]] |Times things | N/A |
 |[[December|http://www.lyndonhill.com/Projects/december.html]] |Image browser | N/A |
 |[[FBReader|https://fbreader.org/content/zaurus]] |ebook reader | N/A |
+|[[JustReader|http://justreader.sourceforge.net/]] |ebook reader | Yes |
 |[[Kangoroo|http://www-alg.ist.hokudai.ac.jp/~jan/kangoroo.html]] |Japanese-English dictionary+ | Yes |
 |[[Kismet|https://sourceforge.net/projects/kismet-qte/]] |Wireless network analyser | Yes |
 |[[Keyring 2012|http://www.lyndonhill.com/Projects/keyring.html]] |Password manager | N/A |
