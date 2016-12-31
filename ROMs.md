@@ -48,7 +48,7 @@ OpenZaurus was available in two flavours:
 
 # [OpenBSD](https://www.openbsd.org/)
 The last version of OpenBSD supporting Zaurus was 6.0, released on 31 July 2016. At that time OpenBSD does not support EABI.
-* [FTP download](http://mirrors.evowise.com/pub/OpenBSD/6.0/zaurus/)
+* [FTP download](http://mirrors.evowise.com/pub/OpenBSD/6.0/zaurus/) (CDN) - check website for nearby mirrors
 
 # [ArchLinux](https://www.archlinux.org/)
 * [ArchLinux user forums](https://archlinuxarm.org/forum)
