@@ -15,6 +15,7 @@ See also: [Feeds](Feeds)
 |[[Keyring 2012|http://www.lyndonhill.com/Projects/keyring.html]] |Password manager | N/A |
 |[[NihongoNirvana|http://nihongonirvana.sourceforge.net/]] |Japanese Kanji look up tool | Yes |
 |[[Prozect|http://www.janerob.com/rob/prozect/]] |Todo list and outliner | Yes |
+|[[qpdf2|https://sourceforge.net/projects/qpdf2/]] |PDF reader | Yes |
 |[[Qtopia Alarm Clock|http://qpealarmclock.sourceforge.net/]] |Alarm clock | Yes |
 |[[Quasar Media Player|https://katastrophos.net/andre/blog/software/quasar-media-player/]] |Music player | Yes |
 |[[RPN Calculator|http://www.neilmoomey.com/software/]] |Reverse Polish Notation calculator | Yes |
