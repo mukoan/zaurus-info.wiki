@@ -1,5 +1,7 @@
 ROMs usually refers to the OS kept in the storage area on a Zaurus which is usually NAND memory. The models with hard disk drives store some system files on there too. Some ROMs require a particular format/partitioning or they won't work.
 
+Note that some of these ROMs are no longer available or difficult to track down.
+
 See also: [[kexecboot|kexecboot]]
 
 # Sharp
@@ -14,13 +16,34 @@ A tweaked kernel was available by a user named Tetsu.
 
 Essentially the Sharp ROM fully translated into English with updated drivers.
 
+Cacko is an improved version of Sharp's ROM put together mainly by Anton Maslovsky. Cako means "Jewel" in Russian. Cacko provides two ROMs, full or light, plus feed. Both offer the same applications if you take the feed into account.
+
+* Supports most clamshell models: SL-C7x0/C860/C1000/C3100
+* 100% English
+* Uses Qtopia 1.5.4 just like Sharp ROM
+* Optimized for Zaurus screen resolution (PDA like environment)
+* Tetsu special kernel
+* Based on kernel 2.4.18, Anton back ported many updates and drivers from the later 2.4 kernel
+* Many device drivers are included for hardware such as CF Bluetooth & WiFi, CF USB host, etc
+* Supports WiFi networking very well, including WPA (if using a card with hostap drivers) 
+
+Cacko uses a compressed file system to store the main file system, and thus is quite space efficient; the downside is there are quite a few symbolic links in the read-write file system into the loopback-mounted cramfs file system in order to allow patching and changes. 
+
+## Cacko/Crow
+
+Cacko/Crow is a ROM for the SL-5000/5500, placing /home on an MMC or SD card. 
+
 ## Guylhelm
 
 Booted into a command line but would load up Qtopia from SD card.
 
-## The Kompany
+## tkcROM
 
-A commercially improved version of the Sharp ROM.
+An interesting modified Sharp ROM. Certain apps stripped out, available as ipks. Home on SD but with a different method to the Cacko/Crow ROM. Also has a modified initrd to enable SD cards larger than 2 GB.
+
+# pdaXrom
+* https://sourceforge.net/projects/pdaxrom/  - Project home page is offline but files available
+* [Meanie's pdaXii13](http://www.users.on.net/~hluc/myZaurus/pdaxii13.html) - patched version
 
 # OpenZaurus
 OpenZaurus (OZ) was based on OpenEmbedded build environment (bitbake).
@@ -30,9 +53,15 @@ OpenZaurus was available in two flavours:
 * Opie (based on Qtopia)
 * GPE (Gnu Palmtop Environment)
 
-# pdaXrom
-* https://sourceforge.net/projects/pdaxrom/  - Project home page is offline but files available
-* [Meanie's pdaXii13](http://www.users.on.net/~hluc/myZaurus/pdaxii13.html) - patched version
+OpenZaurus supports all Zaurus models (except SL-A300 which is very rare device). It's the only distribution with 2.6 kernel for some models.
+
+Many device drivers are included for hardware such as CF cards (bluetooth, wifi, usb host, modems, gps etc). Supports wifi networking very well, including WPA (if using a card with hostap drivers and OZ 3.5.4). 
+
+## Hentges
+
+* Based on OpenZaurus and maintained by Matthias Hentges
+* Uses the OpenZaurus feeds
+* Installs and preconfigures many of the most popular applications 
 
 # Ångström
 * [Angstrom homepage](http://www.angstrom-distribution.org/)
