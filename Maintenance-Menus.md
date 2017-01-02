@@ -6,8 +6,8 @@ These examples are from the SL-C700 but similar menus exist for other models.
 
 See also: [[Special Key Combinations]].
 
-# Boot Menu
-If you unlock the battery, and remove it, lock it after five seconds and keep the external "OK" button pressed
+# Maintenance Menu
+If you unlock the battery and remove it, lock it after five seconds and keep the external "OK" button pressed
 while turning your machine on, you will see a rescue menu in Japanese.
 There are four options
 
@@ -16,15 +16,15 @@ There are four options
 3. Erase all (Format) : all data will be lost, must plug in AC adapter
 4. Update (flash) 
 
-![Boot Menu](https://github.com/mukoan/zaurus-info/blob/master/MaintenanceMenus/SL-C700/maint-menu.jpeg)
+![Maintenance Menu](https://github.com/mukoan/zaurus-info/blob/master/MaintenanceMenus/SL-C700/maint-menu.jpeg)
 
 # Service Menus
-1. Unplug AC adapter
-2. Unlock the battery, and remove it.
+1. Unplug the AC adapter
+2. Unlock the battery and remove it.
 3. Press and keep the external "D" & "M" keys pressed.
 4. Insert the battery, lock it again. 
-5. Turn on your machine (some models it will start automatically).
-6. Next you will see a 3(+) page menus in English. Plug in AC adapter at this point if you want to.
+5. Turn on your machine (some models will start automatically).
+6. Next you will see a 3(+) page menus in English. Plug in the AC adapter at this point if you want to.
 	
 Keep the D & M keys pressed the whole time, or this will not work.
 
