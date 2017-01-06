@@ -71,7 +71,7 @@ Many device drivers are included for hardware such as CF cards (bluetooth, wifi,
 # Debian
 * Pocket Workstation, for Zaurus SL-5500.
 * Titchy Linux, available on the Zaurus SL-C3X00, SL-C1000 and SL-C860 machines. This is a hybrid between OABI and EABI. It uses an OABI file system and an EABI kernel. 
-* [OmegaMoon Debian](http://www.omegamoon.com/blog/static.php?page=ZaurusDebian)
+* [OmegaMoon Debian](http://www.omegamoon.com/blog/static.php?page=ZaurusDebian), based on a 2.6.23 (EABI) kernel from Poky Linux, built using the OpenEmbedded build system. 
 * [Poky Linux](https://www.yoctoproject.org/tools-resources/projects/poky) Distribution **source only** from Yocto project
 * [Andromeda Debian](http://yonggun.tistory.com/77) with Korean language support, a custom rootfs by Yonggun based on Debian EABI unstable version.
 
