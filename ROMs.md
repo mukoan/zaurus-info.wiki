@@ -1,6 +1,8 @@
-ROMs usually refers to the OS kept in the storage area on a Zaurus which is usually NAND memory. The models with hard disk drives store some system files on there too. Some ROMs require a particular format/partitioning or they won't work.
+ROMs usually refers to the OS kept in the storage area on a Zaurus which is usually NAND memory. The models with hard disk drives store some system files on there too. The Sharp ROM has the format/partitioning hard coded and won't run if it is not correct.
 
-Note that some of these ROMs are no longer available or difficult to track down.
+Note that some of these ROMs are no longer available or are difficult to track down.
+
+You can run the system from internal NAND, SD, CF or disk. Multiboot systems are possible, you initially boot a rootfs as the main system and then to boot quickly (bypassing the bootloader stage) into different ROMs as subsystems. New kernels are loaded on the spot with kexec. 
 
 See also: [[kexecboot|kexecboot]]
 
