@@ -1,0 +1,1 @@
+[GPD](http://www.gpd.hk) (Game Pad Digital) are a Chinese company making handheld computers in a clamshell UMPC form factor. Following GPD running Windows 10, there is also the GPD Pocket.
