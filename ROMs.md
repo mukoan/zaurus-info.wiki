@@ -82,6 +82,10 @@ Many device drivers are included for hardware such as CF cards (bluetooth, wifi,
 The last version of OpenBSD supporting Zaurus was 6.0, released on 31 July 2016. At that time OpenBSD does not support EABI.
 * [FTP download](http://mirrors.evowise.com/pub/OpenBSD/6.0/zaurus/) (CDN) - check website for nearby mirrors
 
+# [NetBSD](https://netbsd.org)
+NetBSD 7.1 released on 11 March 2017, supports Zaurus.
+* [Zaurus port](https://netbsd.org/ports/zaurus)
+
 # [ArchLinux](https://www.archlinux.org/)
 * [ArchLinux user forums](https://archlinuxarm.org/forum)
 * [ZALARM](https://github.com/danboid/ZALARM-install)
