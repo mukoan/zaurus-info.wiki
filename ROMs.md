@@ -47,6 +47,14 @@ An interesting modified Sharp ROM. Certain apps stripped out, available as ipks.
 * https://sourceforge.net/projects/pdaxrom/  - Project home page is offline but files available
 * [Meanie's pdaXii13](http://www.users.on.net/~hluc/myZaurus/pdaxii13.html) - patched version
 
+# weeXpc
+
+A distribution sold for clamshell Zauruses, using the same version of applications as used on the Desktop.
+Superceded by OpenPandora and now the [Pyra](https://pyra-handheld.com).
+
+* [Hermocom](https://hermocom.com/archive/20-weexpc) - The homepage for Daniel Hertrich explains about the weeXpc
+
+
 # OpenZaurus
 OpenZaurus (OZ) was based on OpenEmbedded build environment (bitbake).
 It has since been superceded by Angstrom.
