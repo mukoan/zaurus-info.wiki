@@ -46,6 +46,7 @@ An interesting modified Sharp ROM. Certain apps stripped out, available as ipks.
 # pdaXrom
 * https://sourceforge.net/projects/pdaxrom/  - Project home page is offline but files available
 * [Meanie's pdaXii13](http://www.users.on.net/~hluc/myZaurus/pdaxii13.html) - patched version
+* [All pdaXrom releases](http://distro.ibiblio.org/pdaxrom/download/) - From OESF user InSearchOf
 
 # weeXpc
 
