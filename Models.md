@@ -11,16 +11,17 @@ This wiki only includes information about the SL series Zaurus.
 |SL-C750 |Shepherd | Clamshell |Intel XScale PXA255 | | | |
 |SL-C760 |Husky | Clamshell |Intel XScale PXA255 | | | Large battery |
 |SL-C860 |Boxer | Clamshell |Intel XScale PXA255 | | | Mountable as USB storage |
-|SL-C1000 |Akita | Thick clamshell |Intel Xscale PXA270 | 128MB | 64MB | |
+|SL-C1000 |Akita | Thick clamshell |Intel XScale PXA270 | 128MB | 64MB | |
 |SL-C3000 |Spitz | Thick clamshell |Intel XScale PXA270 | 16MB?  | 64MB | 4GB HDD |
 |SL-C3100 |Borzoi | Thick clamshell |Intel XScale PXA270 | 128MB | 64MB | 4GB HDD |
 |SL-C3200 |Terrier | Thick clamshell |Intel XScale PXA270 @ 416MHz | 128MB | 64MB | 6GB HDD |
 
 ## Notes
 * SL-5000D was a developer model
+* SL-5000D, SL-5500 and SL-A300 had QVGA displays, all other models had VGA displays 
 * SL-A300 only model without physical keyboard
 * SL-B500 model name for Japan, named SL-5600 outside Japan
-* SL-C700 and above use CGS display
-* SL-C6000 Models
+* SL-C700 and above use Continuous Grain Silicon (CGS) display
+* SL-C6000 models:
   * L same as N and has Wi-Fi
   * W same as N and has Wi-Fi and Bluetooth
