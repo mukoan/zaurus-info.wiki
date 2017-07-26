@@ -22,6 +22,7 @@ This wiki only includes information about the SL series Zaurus.
 * SL-A300 only model without physical keyboard
 * SL-B500 model name for Japan, named SL-5600 outside Japan
 * SL-C700 and above use Continuous Grain Silicon (CGS) display
+* SL-C5600, SL-C750 and SL-C760 were released for Chinese market as the SL-C5600C, SL-C7500C and SL-C7600C respectively
 * SL-C6000 models:
   * L same as N and has Wi-Fi
   * W same as N and has Wi-Fi and Bluetooth
