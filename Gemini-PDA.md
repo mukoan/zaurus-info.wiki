@@ -17,7 +17,7 @@ Gemini is a PDA developed by [Planet Computers](https://www.planetcom.co.uk/) an
 4220 mAh lithium-ion
 
 ## Network
-802.11 a/b/g/n/ac WiFi, Bluetooth
+802.11 a/b/g/n/ac WiFi, Bluetooth, 4G (optional)
 
 ## Ports
 USB type C &times; 2, micro SD, SIM, headphone 
