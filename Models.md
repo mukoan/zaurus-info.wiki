@@ -1,4 +1,4 @@
-This wiki only includes information about the SL series Zaurus.
+This page only has information on Sharp Zaurus, the wiki only includes information about the SL series Zaurus.
 
  Model | Nickname | Type | Processor | NAND | RAM | H/W 
 -------|----------|------|-----------|------|-----|-----
