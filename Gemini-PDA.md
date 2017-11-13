@@ -6,7 +6,7 @@ Gemini is a PDA developed by [Planet Computers](https://www.planetcom.co.uk/) an
 # Gemini Specification (target)
 
 ## System Hardware
-* Cortex A72 at 2.6 GHz &times; 2, Cortex A53 at 2 GHz &times; 4, Cortex A53 at 1.6 GHz &times; 4
+* 10 core CPU: Cortex A72 at 2.6 GHz &times; 2, Cortex A53 at 2 GHz &times; 4, Cortex A53 at 1.6 GHz &times; 4
 * 4 GB RAM, 64 GB ROM
 * ARM Mali GPU at 875 MHz
 
