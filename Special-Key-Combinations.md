@@ -10,3 +10,5 @@ Use with caution.
 | SL-C860 | Power+OK | Power+D+M | | | |
 | SL-C1000 | | | D+B+Reset | | |
 | SL-C3X00 | Power+OK | Power+D+M, M+D+Reset, Fn+D+P+Reset (3200) | Power+D+B, D+B+Reset (3000) | | |
+
+To take a screen grab, use <kbd>Fn</kbd>+<kbd>Shift</kbd>+<kbd>C</kdb>.
